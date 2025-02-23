@@ -31,6 +31,8 @@ step:6  cmd to push the 22it031.txt file
 step:7 Display
 ![image](https://github.com/user-attachments/assets/f024e7a6-5af0-4b2c-8d8a-0d8533efc81c)
 
+![image](https://github.com/user-attachments/assets/d943034a-0ebd-43f9-b4fd-de3318cdda53)
+
 
 
 
