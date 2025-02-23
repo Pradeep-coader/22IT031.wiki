@@ -25,3 +25,10 @@ step:4 git commit-m "Added 22it031.txt"
 step:5 git log
 ![image](https://github.com/user-attachments/assets/18513cc8-b6a1-4e5d-a0cb-56fe5518539c)
 
+step:6  cmd to push the 22it031.txt file
+![image](https://github.com/user-attachments/assets/af26e72d-313d-4ac0-a728-b789f3e033e6)
+
+step:7 Display
+
+
+
