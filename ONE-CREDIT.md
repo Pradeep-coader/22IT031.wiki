@@ -22,3 +22,6 @@ step:3 add user name and user email
 step:4 git commit-m "Added 22it031.txt"
 ![image](https://github.com/user-attachments/assets/362b554b-cd01-4f70-a982-41a65cf68843)
 
+step:5 git log
+![image](https://github.com/user-attachments/assets/18513cc8-b6a1-4e5d-a0cb-56fe5518539c)
+
