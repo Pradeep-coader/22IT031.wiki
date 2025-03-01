@@ -16,3 +16,7 @@ docker pull images
 
 docker rmi nginx
 ![image](https://github.com/user-attachments/assets/1d99d60a-80e2-47ea-8ea8-9a948eb53970)
+
+docker run hello-world
+![image](https://github.com/user-attachments/assets/c71a804c-f5e0-49fd-9df7-9c0e3289bdde)
+
