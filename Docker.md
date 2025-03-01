@@ -61,6 +61,12 @@ docker run -d -p 31:80 docker/getting-started
 localhost:31
 ![image](https://github.com/user-attachments/assets/659699de-753a-4c7a-a4c6-4bd51f74fa06)
 
+docker login
+![image](https://github.com/user-attachments/assets/d9612914-52b5-4d1a-8c73-5a8fa63dc0d9)
+
+docker logout
+![image](https://github.com/user-attachments/assets/e66bc640-5740-4e25-9e32-099ddb1868a6)
+
 
 
 
