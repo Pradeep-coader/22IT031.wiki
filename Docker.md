@@ -49,6 +49,17 @@ docker run -d docker/getting-started
 docker container ps
 ![image](https://github.com/user-attachments/assets/fd756820-650d-4e55-b0b5-ec2d73133932)
 
+docker run -d -p 31:80 docker/getting-started
+![image](https://github.com/user-attachments/assets/9f83b6c0-e842-4835-85eb-7614957d321a)
+
+-p host_port:container_port
+![image](https://github.com/user-attachments/assets/c94ae6b6-5f8a-4b57-84be-9892480d2df5)
+
+-p 31:80
+![image](https://github.com/user-attachments/assets/25c97df7-7348-43cf-8f95-97fc65d69bb5)
+
+
+
 
 
 
