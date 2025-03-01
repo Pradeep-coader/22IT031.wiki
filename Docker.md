@@ -40,6 +40,16 @@ docker  images
 docker run docker/getting-started
 ![image](https://github.com/user-attachments/assets/91716c1e-cf19-4bef-bb51-a39092773502)
 
+docker run docker/getting-started
+![image](https://github.com/user-attachments/assets/dfe15d87-2d42-4b67-8b05-af503d7a56cc)
+
+docker run -d docker/getting-started
+![image](https://github.com/user-attachments/assets/c5d8da80-dbcf-4216-a068-1e32679f3e84)
+
+docker container ps
+![image](https://github.com/user-attachments/assets/fd756820-650d-4e55-b0b5-ec2d73133932)
+
+
 
 
 
