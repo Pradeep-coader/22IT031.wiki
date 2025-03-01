@@ -4,3 +4,9 @@ Create docker accout and login
 
 Docker version
 ![image](https://github.com/user-attachments/assets/48ffb9bb-f55a-4830-9cb6-9b1d8c5e8ee6)
+
+Docker pull nginx
+![image](https://github.com/user-attachments/assets/d6927cc7-b0aa-4579-affd-7bbabf16b209)
+
+Docker  pull hello-world
+![image](https://github.com/user-attachments/assets/b7694c5b-703d-4c20-90be-41fa116c1f0a)
