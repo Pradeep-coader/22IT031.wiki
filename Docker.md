@@ -10,3 +10,6 @@ Docker pull nginx
 
 Docker  pull hello-world
 ![image](https://github.com/user-attachments/assets/b7694c5b-703d-4c20-90be-41fa116c1f0a)
+
+docker pull images
+![image](https://github.com/user-attachments/assets/97f209ba-c8c2-455b-963f-1f955bfdab84)
