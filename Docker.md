@@ -37,6 +37,9 @@ docker/getting-started
 docker  images
 ![image](https://github.com/user-attachments/assets/7b9e22a9-4bcf-47f3-b0f1-949ce366b611)
 
+docker run docker/getting-started
+![image](https://github.com/user-attachments/assets/91716c1e-cf19-4bef-bb51-a39092773502)
+
 
 
 
