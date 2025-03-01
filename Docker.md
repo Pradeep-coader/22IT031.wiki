@@ -13,3 +13,6 @@ Docker  pull hello-world
 
 docker pull images
 ![image](https://github.com/user-attachments/assets/97f209ba-c8c2-455b-963f-1f955bfdab84)
+
+docker rmi nginx
+![image](https://github.com/user-attachments/assets/1d99d60a-80e2-47ea-8ea8-9a948eb53970)
