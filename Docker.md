@@ -20,3 +20,7 @@ docker rmi nginx
 docker run hello-world
 ![image](https://github.com/user-attachments/assets/c71a804c-f5e0-49fd-9df7-9c0e3289bdde)
 
+docker container ls
+
+
+
