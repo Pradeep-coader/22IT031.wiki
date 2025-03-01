@@ -29,6 +29,15 @@ docker container ps
 docker container ps -a
 ![image](https://github.com/user-attachments/assets/c62cb3f3-8392-4d05-83a1-09121ba6c0db)
 
+container rm
+
+docker/getting-started
+![image](https://github.com/user-attachments/assets/b3d936a0-abec-4b57-ac96-23dbc453b46a)
+
+docker  images
+![image](https://github.com/user-attachments/assets/7b9e22a9-4bcf-47f3-b0f1-949ce366b611)
+
+
 
 
 
