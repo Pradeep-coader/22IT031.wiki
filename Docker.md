@@ -21,6 +21,16 @@ docker run hello-world
 ![image](https://github.com/user-attachments/assets/c71a804c-f5e0-49fd-9df7-9c0e3289bdde)
 
 docker container ls
+![image](https://github.com/user-attachments/assets/1c1a91f2-dce2-4dbe-979f-df07a5f053ca)
+
+docker container ps
+![image](https://github.com/user-attachments/assets/89466475-a4b9-4d03-922e-d252d12fe0df)
+
+docker container ps -a
+![image](https://github.com/user-attachments/assets/c62cb3f3-8392-4d05-83a1-09121ba6c0db)
+
+
+
 
 
 
