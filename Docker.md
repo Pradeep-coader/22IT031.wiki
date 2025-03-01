@@ -58,6 +58,10 @@ docker run -d -p 31:80 docker/getting-started
 -p 31:80
 ![image](https://github.com/user-attachments/assets/25c97df7-7348-43cf-8f95-97fc65d69bb5)
 
+localhost:31
+![image](https://github.com/user-attachments/assets/659699de-753a-4c7a-a4c6-4bd51f74fa06)
+
+
 
 
 
