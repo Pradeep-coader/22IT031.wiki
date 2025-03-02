@@ -7,3 +7,7 @@ create a compose file and run the compose file(cmd:docker compose up -d)
 port 5001
 ![image](https://github.com/user-attachments/assets/db179e89-a847-4fca-9aa9-fdeda7234ad4)
 
+port 5002
+![image](https://github.com/user-attachments/assets/2c03d7e8-0db9-4f5e-80a7-7c0260865008)
+
+
